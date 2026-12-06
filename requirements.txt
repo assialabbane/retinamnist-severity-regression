@@ -1,0 +1,7 @@
+﻿# Runtime dependencies for the training script.
+torch>=2.0
+torchvision
+medmnist>=3.0
+scikit-learn>=1.2
+matplotlib>=3.7
+numpy>=1.24
