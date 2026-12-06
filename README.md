@@ -58,7 +58,7 @@ Les checkpoints (`results/*_best.pt`) et les figures (`results/*_results.png`) s
 - Perte Smooth L1, optimiseur Adam et sélection du checkpoint par MAE de validation.
 - Mesures : MAE, RMSE, R² et accuracy après arrondi de la prédiction au niveau le plus proche.
 
-Le notebook [medical-image-regression-retinamnist.ipynb](medical-image-regression-retinamnist.ipynb) contient un parcours guidé pour reproduire les expériences dans Kaggle avec les données MedMNIST 128.
+Le notebook [medical-image-regression-retinamnist.ipynb](medical-image-regression-retinamnist.ipynb) contient un parcours guidé pour reproduire les expériences dans Kaggle avec les données MedMNIST 128. Il inclut aussi une exploration de la distribution des classes et d'images exemples, une baseline qui prédit la moyenne des scores d'entraînement, des matrices de confusion et une MAE par niveau. Ces analyses utilisent le jeu de test uniquement pour l'évaluation finale, pas pour choisir le modèle.
 
 ## Limites et suites possibles
 

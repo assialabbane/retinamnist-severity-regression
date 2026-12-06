@@ -83,9 +83,10 @@ class SmallCNN(nn.Module):
 class ResNetRegressor(nn.Module):
     """ResNet18 pre-entraine, derniere couche remplacee par une sortie de regression."""
 
-    def __init__(self):
+    def __init__(self, pretrained=True):
         super().__init__()
-        self.net = models.resnet18(weights=models.ResNet18_Weights.DEFAULT)
+        weights = models.ResNet18_Weights.DEFAULT if pretrained else None
+        self.net = models.resnet18(weights=weights)
         self.net.fc = nn.Linear(self.net.fc.in_features, 1)
 
     def forward(self, x):
