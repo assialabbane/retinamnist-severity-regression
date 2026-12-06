@@ -2,6 +2,8 @@ __pycache__/
 *.pyc
 data/
 *.npz
-results/*.pt
+*.pt
+retinamnist-source.zip
+retinamnist-source/
 .ipynb_checkpoints/
 .DS_Store
